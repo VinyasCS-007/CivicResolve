@@ -1,0 +1,8 @@
+{
+  "name": "CivicResolve",
+  "description": "An AI-powered legal and civic aid platform for Indian citizens to resolve disputes and draft legal documents.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
